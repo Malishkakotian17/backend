@@ -2,7 +2,7 @@ from flask import Flask, jsonify
 
 app = Flask(__name__)
 
-@app.route('/')
+00.@app.route('/')
 def fibonacci():
     fib = [0, 1]
     for _ in range(8):
